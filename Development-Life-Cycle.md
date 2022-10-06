@@ -10,20 +10,20 @@ Repository geforkt, na de voorbeelden gekeken die ik moest na maken, opzet van h
 
 # 🎨 Schetsen
 
-## ✏️ 9 Basic Grid Layouts 
+ **✏️ 9 Basic Grid Layouts **
 ![IMG-0560](https://user-images.githubusercontent.com/94745953/194297316-1d8bb59b-8dfb-4d01-bb28-fab935dec790.jpg)
 
 ![IMG-0561](https://user-images.githubusercontent.com/94745953/194297275-8d207e42-629e-418b-ab20-348013df2fba.jpg)
 ![IMG-0562](https://user-images.githubusercontent.com/94745953/194297302-fc08f53a-4b9e-4bb0-b499-eec4202c1228.jpg)
 
-## ✏️ 9 Advanced Gird Layouts
+**✏️ 9 Advanced Gird Layouts**
 
 
 # 🛠Bouwen 
 
 Html bestand was aanwezig hier heb ik alleen nog namen van alles grid areas toegevoegd zoals header, main, navaar, footer".
 
-### Opzet als volgt in Css <style></style> :
+**Opzet als volgt in Css <style></style> :**
 
  
 body{
@@ -37,7 +37,7 @@ grid-template-row: (rijen horizontaal geteld) en (met "fr" bepaal je breedte);
 grid-template- areas: (dit bepaald waar blokken gaan staan)-  ("header header"= 2 kolommen) of ("header"= 1 kolom);
 
 
-### (onderstaand is om per blok/cell te definiëren) 
+**(onderstaand is om per blok/cell te definiëren**) 
 header{
 grid-area:header;}
 
