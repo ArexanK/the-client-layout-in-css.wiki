@@ -37,7 +37,7 @@ grid-template-row: (rijen horizontaal geteld) en (met "fr" bepaal je breedte);
 grid-template- areas: (dit bepaald waar blokken gaan staan)-  ("header header"= 2 kolommen) of ("header"= 1 kolom);
 
 
-### (onderstaand is op per blok/cell te definiëren) 
+### (onderstaand is om per blok/cell te definiëren) 
 header{
 grid-area:header;}
 
