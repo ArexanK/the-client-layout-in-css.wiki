@@ -27,6 +27,8 @@ Html bestand was aanwezig hier heb ik alleen nog namen van alles grid areas toeg
 
 **Opzet als volgt in Css <style></style> :**
 
+Na dat ik deze opzet had gemaakt, heb ik vooral zitten schuiven met de waardes om alle andere basic layouts te krijgen. 
+
  
 body{
 
