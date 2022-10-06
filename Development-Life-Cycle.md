@@ -21,6 +21,8 @@ Repository geforkt, na de voorbeelden gekeken die ik moest na maken, opzet van h
 
 # 🛠Bouwen 
 
+### **9 Basic layouts uitleg **
+
 Html bestand was aanwezig hier heb ik alleen nog namen van alles grid areas toegevoegd zoals header, main, navaar, footer".
 
 **Opzet als volgt in Css <style></style> :**
@@ -38,6 +40,8 @@ grid-template- areas: (dit bepaald waar blokken gaan staan)-  ("header header"= 
 
 
 **(onderstaand is om per blok/cell te definiëren**) 
+
+
 header{
 grid-area:header;}
 
@@ -51,6 +55,15 @@ footer{
 grid-area: footer;}
 
 _(omdat ik de Grid les heb gemist, heb ik als bron: "CSS grid course van freeCodeCamp" doorgenomen)_
+
+
+### 9 advanced layouts uitleg
+
+
+
+
+
+
 
 # 🖇 Integreren 
 
