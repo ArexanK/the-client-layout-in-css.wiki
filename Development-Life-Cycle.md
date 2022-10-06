@@ -50,7 +50,7 @@ grid-area: nav;}
 footer{
 grid-area: footer;}
 
-(omdat ik de Grid les heb gemist, heb ik als bron: "CSS grid course van freeCodeCamp" doorgenomen)
+_(omdat ik de Grid les heb gemist, heb ik als bron: "CSS grid course van freeCodeCamp" doorgenomen)_
 
 # 🖇 Integreren 
 
