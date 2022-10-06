@@ -50,6 +50,8 @@ grid-area: nav;}
 footer{
 grid-area: footer;}
 
+(omdat ik de Grid les heb gemist, heb ik als bron: "CSS grid course van freeCodeCamp" doorgenomen)
+
 # 🖇 Integreren 
 
 Ik ben begonnen met maken van 9 basic layouts vervolgens heb ik dit gepusht en commit. Daarna ben ik begonnen met 9 advanced layouts en opnieuw gepusht en commit.
