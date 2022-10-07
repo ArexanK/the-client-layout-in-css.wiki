@@ -73,6 +73,9 @@ Na dat ik deze opzet had gemaakt, heb ik vooral zitten schuiven met de waardes o
 
 * Advanced Layout 1:
 
+[
+](https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/advanced/advanced-layout-1.html)
+
 1. Display; grid;
 2. grid-template-columns: 2fr 2fr;
 3. grid-template-rows: 2fr 2fr 2fr 2fr;
