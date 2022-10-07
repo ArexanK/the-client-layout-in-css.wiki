@@ -69,12 +69,46 @@ Na dat ik deze opzet had gemaakt, heb ik vooral zitten schuiven met de waardes o
 ⭐️(omdat ik de Grid les heb gemist, heb ik als bron: "CSS grid course van freeCodeCamp" doorgenomen)_
 
 
+### Basic layout 1:
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/basic/basic-layout-1.html)
+
+### Basic Layout 2:
+
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/basic/basic-layout-2.html)
+
+### Basic Layout 3:
+
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/basic/basic-layout-3.html)
+
+### Basic layout 4:
+
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/basic/basic-layout-4.html)
+
+### Basic Layout 5:
+
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/basic/basic-layout-5.html)
+
+### Basic Layout 6:
+
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/basic/basic-layout-6.html)
+
+### Basic layout 7:
+
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/basic/basic-layout-7.html)
+
+### Basic Layout 8:
+
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/basic/basic-layout-8.html)
+
+### Basic Layout 9:
+
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/basic/basic-layout-9.html)
+
 ### 📌 9 advanced layouts uitleg
 
 * Advanced Layout 1:
 
-[
-](https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/advanced/advanced-layout-1.html)
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/advanced/advanced-layout-1.html)
 
 1. Display; grid;
 2. grid-template-columns: 2fr 2fr;
@@ -92,6 +126,9 @@ nog maken
 
 * Advanced Layout 3:
 
+
+
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/advanced/advanced-layout-3.html)
 nog maken
 ***
 
@@ -110,8 +147,7 @@ Creëren van 4 blokken
 2. clip-path: polygon(0 0, 100% 0, 100% 73%, 0 87%);
         /* clip-path: polygon geeft een cell/blok een schuine bovenkant*/
       }
-
-***
+(https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/advanced/advanced-layout-4.html)***
 
 * Advanced Layout 5:
  nog maken
