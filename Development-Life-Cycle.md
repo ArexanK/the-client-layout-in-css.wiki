@@ -10,7 +10,7 @@ Repository geforkt, na de voorbeelden gekeken die ik moest na maken, opzet van h
 
 # 🎨 Schetsen
 
- **✏️ 9 Basic Grid Layouts **
+  **✏️ 9 Basic Grid Layouts **
 ![IMG-0560](https://user-images.githubusercontent.com/94745953/194297316-1d8bb59b-8dfb-4d01-bb28-fab935dec790.jpg)
 
 ![IMG-0561](https://user-images.githubusercontent.com/94745953/194297275-8d207e42-629e-418b-ab20-348013df2fba.jpg)
@@ -21,47 +21,89 @@ Repository geforkt, na de voorbeelden gekeken die ik moest na maken, opzet van h
 
 # 🛠Bouwen 
 
-### **9 Basic layouts uitleg **
+### Uitleg CSS code  **
 
 Html bestand was aanwezig hier heb ik alleen nog namen van alles grid areas toegevoegd zoals header, main, navaar, footer".
 
-**Opzet als volgt in Css <style></style> :**
+### 📌9 Basic layouts 1-9 :
 
 Na dat ik deze opzet had gemaakt, heb ik vooral zitten schuiven met de waardes om alle andere basic layouts te krijgen. 
 
  
-body{
+* body{
 
-display: grid;
+* display: grid;
 
-grid-template-coloums: (kolommen verticaal geteld) en (met "fr" bepaal je breedte);
+* grid-template-coloums: (kolommen verticaal geteld) en (met "fr" bepaal je breedte);
 
-grid-template-row: (rijen horizontaal geteld) en (met "fr" bepaal je breedte);
+* grid-template-row: (rijen horizontaal geteld) en (met "fr" bepaal je breedte);
 
-grid-template- areas: (dit bepaald waar blokken gaan staan)-  ("header header"= 2 kolommen) of ("header"= 1 kolom);
-
-
-**(onderstaand is om per blok/cell te definiëren**) 
+* grid-template- areas: (dit bepaald waar blokken gaan staan)-  ("header header"= 2 kolommen) of ("header"= 1 kolom);
 
 
-header{
-grid-area:header;}
+⭐️(onderstaand is om per blok/cell te definiëren) 
 
-main{
-grid-area: main;}
+*  header{
+* grid-area:header;}
 
-nav{
-grid-area: nav;}
+* main{
+* grid-area: main;}
 
-footer{
-grid-area: footer;}
+* nav{
+* grid-area: nav;}
 
-_(omdat ik de Grid les heb gemist, heb ik als bron: "CSS grid course van freeCodeCamp" doorgenomen)_
-
-
-### 9 advanced layouts uitleg
+*  footer{
+*  grid-area: footer;}
 
 
+
+⭐️(omdat ik de Grid les heb gemist, heb ik als bron: "CSS grid course van freeCodeCamp" doorgenomen)_
+
+
+### 📌 9 advanced layouts uitleg
+
+* Advanced Layout 1:
+
+
+***
+
+* Advanced Layout 2:
+
+***
+
+* Advanced Layout 3:
+
+***
+
+* Advanced Layout 4:
+Creëren van 4 blokken
+
+
+1. Display; grid;
+2. grid-template-columns: 4fr 4fr;
+3. grid-template-rows: 4fr 4fr;
+4. grid-template-areas: "nav header" "main footer";
+
+⭐️ vervolgens gebruik gemaakt van bron: https://bennettfeely.com/clippy/ om met clip-path: polygon(waardes) de bovenste 2 blokken een schuine onderkant te geven en onderste 2 blokken schuine bovenkant. Vanuit de websites heb ik de waardes kunnen kopiëren nadat ik de blokken goed had gepositioneerd. 
+ header {
+1. grid-area: header;
+2. clip-path: polygon(0 0, 100% 0, 100% 73%, 0 87%);
+        /* clip-path: polygon geeft een cell/blok een schuine bovenkant*/
+      }
+
+***
+
+* Advanced Layout 5:
+
+***
+
+* Advanced Layout 6:
+
+* Advanced Layout 7:
+
+* Advanced Layout 8: 
+
+* Advanced Layout 9:
 
 
 
