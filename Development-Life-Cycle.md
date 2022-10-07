@@ -106,7 +106,7 @@ Na dat ik deze opzet had gemaakt, heb ik vooral zitten schuiven met de waardes o
 
 ### 📌 9 advanced layouts uitleg
 
-* Advanced Layout 1:
+### Advanced Layout 1:
 
 (https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/advanced/advanced-layout-1.html)
 
@@ -119,12 +119,12 @@ Na dat ik deze opzet had gemaakt, heb ik vooral zitten schuiven met de waardes o
 
 ***
 
-* Advanced Layout 2:
+### Advanced Layout 2:
 
 nog maken 
 ***
 
-* Advanced Layout 3:
+### Advanced Layout 3:
 
 
 
@@ -132,7 +132,7 @@ nog maken
 nog maken
 ***
 
-* Advanced Layout 4:
+### Advanced Layout 4:
 Creëren van 4 blokken
 
 
@@ -149,16 +149,16 @@ Creëren van 4 blokken
       }
 (https://github.com/ArexanK/the-client-layout-in-css/blob/main/src/advanced/advanced-layout-4.html)***
 
-* Advanced Layout 5:
+### Advanced Layout 5:
  nog maken
 ***
 
-* Advanced Layout 6:
+### Advanced Layout 6:
 
 nog maken
 ***
 
-* Advanced Layout 7:
+### Advanced Layout 7:
 
 nog maken
 ***
@@ -170,7 +170,7 @@ nog maken
 
 ***
 
-* Advanced Layout 9:
+### Advanced Layout 9:
 
 
 
