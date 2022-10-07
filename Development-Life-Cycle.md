@@ -18,6 +18,15 @@ Repository geforkt, na de voorbeelden gekeken die ik moest na maken, opzet van h
 
 **✏️ 9 Advanced Gird Layouts**
 
+![IMG_0569](https://user-images.githubusercontent.com/94745953/194521145-e7a30bb3-e1bb-44ff-a2f0-9592929938fe.jpg)
+
+![IMG_0570](https://user-images.githubusercontent.com/94745953/194521186-b63b83d4-ff19-4002-a325-a0ea14b9f5ad.jpg)
+
+![IMG_0571](https://user-images.githubusercontent.com/94745953/194521215-731e72b8-609f-4ec0-b5d5-371e9c111cda.jpg)
+
+
+
+
 
 # 🛠Bouwen 
 
