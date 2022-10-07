@@ -73,15 +73,23 @@ Na dat ik deze opzet had gemaakt, heb ik vooral zitten schuiven met de waardes o
 
 * Advanced Layout 1:
 
+1. Display; grid;
+2. grid-template-columns: 2fr 2fr;
+3. grid-template-rows: 2fr 2fr 2fr 2fr;
+4. grid-template-areas: ". header header" "nav nav ." ". main main" ". footer footer". ("." is voor witte vak)
+
+(grid-area: header; nav; main; footer;)
 
 ***
 
 * Advanced Layout 2:
 
+nog maken 
 ***
 
 * Advanced Layout 3:
 
+nog maken
 ***
 
 * Advanced Layout 4:
@@ -95,7 +103,7 @@ Creëren van 4 blokken
 
 ⭐️ vervolgens gebruik gemaakt van bron: https://bennettfeely.com/clippy/ om met clip-path: polygon(waardes) de bovenste 2 blokken een schuine onderkant te geven en onderste 2 blokken schuine bovenkant. Vanuit de websites heb ik de waardes kunnen kopiëren nadat ik de blokken goed had gepositioneerd. 
  header {
-1. grid-area: header;
+1. grid-area: header; 
 2. clip-path: polygon(0 0, 100% 0, 100% 73%, 0 87%);
         /* clip-path: polygon geeft een cell/blok een schuine bovenkant*/
       }
@@ -103,18 +111,31 @@ Creëren van 4 blokken
 ***
 
 * Advanced Layout 5:
-
+ nog maken
 ***
 
 * Advanced Layout 6:
 
+nog maken
+***
+
 * Advanced Layout 7:
 
+nog maken
+***
+
+
 * Advanced Layout 8: 
+
+nog maken
+
+***
 
 * Advanced Layout 9:
 
 
+
+***
 
 
 
@@ -124,6 +145,8 @@ Ik ben begonnen met maken van 9 basic layouts vervolgens heb ik dit gepusht en c
 
 
 # 🖥Testen
+
+n.v.t
 
 
 
